@@ -1,0 +1,6 @@
+{
+  "name": "Luxaura — Luxury Fragrances & Signature Scents",
+  "description": "Explore Luxaura's curated collection of luxury Eau de Parfum fragrances, best sellers, atelier story, and bespoke scent consultations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
